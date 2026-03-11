@@ -1,0 +1,22 @@
+ #include <iostream>
+
+using namespace std;
+main() {
+
+  char lapiz, lapicero;
+  cout << "Trae Lapiz (s/n):";
+  cin >> lapiz;
+  cout << "Trae lapicero (s/n):";
+  cin >> lapicero;
+  // puede entrar a mi clase si usted trae un Lapiz y un Lapicere
+  // and (y) = el valor es verdadero si ambas son verdaderas
+  // puede entrar a mi clase si usted trae un Lapiz o un Lapicere
+  // or (0) = el valor es verdadero si por lo menos una es verdadera
+  if (lapiz == 's' || lapicero == 's') {
+    cout << "Ingresa" << endl;
+  } else {
+    cout << "Lo siento no puede Ingresar" << endl;
+  }
+
+  system("pause");
+}
